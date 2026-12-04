@@ -45,11 +45,14 @@ key.addEventListener('change', () => {
 const list = getElement(HTMLElement, 'vpn-list')
 const nuist = getElement(HTMLInputElement, 'builtin-nuist')
 const template = getElement(HTMLTemplateElement, 'custom-template').content.firstElementChild
-function addCustom(vpns: {
-	[added: string]: {
-		origin: string
-	}
-}) {
+function addCustom(
+	vpns: Record<
+		string,
+		{
+			origin: string
+		}
+	>,
+) {
 	list.append(
 		...Object.entries(vpns).map(([index, { origin: added }]) => {
 			const clone = template?.cloneNode(true)

@@ -92,9 +92,6 @@ section:last-of-type {
 	background: #52c41a;
 	color: white;
 }
-.custom-form button:hover {
-	background: #73d13d;
-}
 .custom-form input {
 	border: 1px solid #d9d9d9;
 	border-radius: 6px;
@@ -103,11 +100,6 @@ section:last-of-type {
 	padding: 10px 12px;
 	transition: all 0.3s ease;
 	width: 100%;
-}
-.custom-form input:focus {
-	border-color: #007af5;
-	box-shadow: 0 0 0 2px rgba(0, 122, 245, 0.2);
-	outline: none;
 }
 .custom-form label {
 	color: #333;
@@ -128,9 +120,6 @@ section:last-of-type {
 	padding: 6px 12px;
 	transition: all 0.3s ease;
 }
-.vpn-list button:hover {
-	background: #ff7875;
-}
 .vpn-list div {
 	flex: 1;
 	transition: color 0.3s ease;
@@ -148,10 +137,6 @@ section:last-of-type {
 	margin-right: 12px;
 	width: 18px;
 }
-.vpn-list input:checked {
-	color: #007af5;
-	font-weight: 600;
-}
 .vpn-list label {
 	align-items: center;
 	border: 1px solid #e8e8e8;
@@ -161,6 +146,21 @@ section:last-of-type {
 	margin-bottom: 8px;
 	padding: 12px;
 	transition: all 0.3s ease;
+}
+.custom-form button:hover {
+	background: #73d13d;
+}
+.custom-form input:focus {
+	border-color: #007af5;
+	box-shadow: 0 0 0 2px rgba(0, 122, 245, 0.2);
+	outline: none;
+}
+.vpn-list button:hover {
+	background: #ff7875;
+}
+.vpn-list input:checked {
+	color: #007af5;
+	font-weight: 600;
 }
 .vpn-list label:hover {
 	background-color: #f0f7ff;
