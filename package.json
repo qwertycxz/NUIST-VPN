@@ -9,7 +9,7 @@
 		"@biomejs/biome": "^2.6.10",
 		"@types/chrome": "^0.3.9",
 		"@types/node": "^26.6.11",
-		"prettier": "^3.10.1",
+		"prettier": "^3.10.2",
 		"typescript": "^7.0.2"
 	},
 	"funding": "https://ko-fi.com/qwertycxz",
