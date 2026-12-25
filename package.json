@@ -10,7 +10,7 @@
 		"@types/chrome": "^0.3.10",
 		"@types/node": "^26.6.12",
 		"prettier": "^3.10.3",
-		"typescript": "^7.0.2"
+		"typescript": "^7.1.2"
 	},
 	"funding": "https://ko-fi.com/qwertycxz",
 	"license": "Apache-2.0",
